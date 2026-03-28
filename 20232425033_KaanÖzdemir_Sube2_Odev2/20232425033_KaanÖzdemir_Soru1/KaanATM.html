@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KaanATM</title>
+</head>
+<body>
+    <script>
+        function bakiyeGoster(){
+            alert(`Güncel bakiyeniz ${bakiye}TL`);
+        }
+        function bakiyeCek(){
+            while(true){
+                let tutar = Number(prompt("Çekmek istediğiniz mikatırı girin :"));
+                if(isNaN(tutar)){
+                    alert("Lütfen sayı girin!");
+                }
+                else if(tutar>bakiye){
+                    alert("Girdğiniz miktar bakiyenizden fazla!")
+                }
+                else{
+                    bakiye -= tutar;
+                    alert(`${tutar} kadar para çektiniz, güncel bakiyeniz : ${bakiye}TL`);
+                    break;
+                }
+            }
+        }
+        function bakiyeYatir(){
+            while(true){
+                let tutar = Number(prompt("Yatırılacak miktarı girin : "));
+                if(isNaN(tutar)){
+                    alert("Lütfen sayı girin : ");
+                }
+                else if(tutar<0){
+                    alert("Girdiğiniz değer 0'dan büyük olmalı!");
+                }
+                else{
+                    bakiye += tutar;
+                    alert(`Güncel Bakiyeniz ${bakiye}TL`);
+                    break;
+                }
+            }
+            
+        }
+        let bakiye = 0;
+        while(true){
+            let secim = Number(prompt("Seçim Yapın :\n 1) Bakiyeyi Göster \n 2) Bakiye Çek \n 3) Bakiye Yatır"));
+            if(secim == 1 || secim ==2 || secim ==3){
+                switch(secim){
+                    case 1: bakiyeGoster();
+                        break;
+                    case 2: bakiyeCek();
+                        break;
+                    case 3: bakiyeYatir();
+                        break;
+                    default : alert("Hatalı giriş yaptınız!")
+                }
+            }else{alert("0 - 3 arası sayı girin!");}
+        }
+    </script>
+</body>
+</html>

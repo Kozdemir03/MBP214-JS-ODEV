@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fibo-ilk-20</title>
+</head>
+<body>
+    <script>
+        let sonTop = 1;
+        let onceki = 0;
+        let sonraki =0;
+        let sayac = 1;
+        document.writeln(onceki+"<br>");
+        document.writeln(sonTop+"<br>");
+        while(sayac<=18){
+            sonraki = onceki + sonTop;
+            onceki = sonTop;
+            sonTop = sonraki;
+            sayac++;
+            document.writeln(sonTop + "<br>");
+        }
+    </script>
+</body>
+</html>

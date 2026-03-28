@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oğrenci Sistemi</title>
+</head>
+<body>
+    <script>
+        let yas;
+        while(true){
+            yas = Number(prompt("Yaşınızı Giriniz : "));
+            if(isNaN(yas)){alert("Geçerli br yaş giriniz")}else{break;}
+        }
+        let ogrMi = confirm("Öğrenci misinizi?");
+        if(yas<18){alert("Reşit değilsiniz")}
+        else if(yas>=18 && ogrMi){alert("Hoşgekdiniz öğrenci")}
+        else if(yas<=18 && !ogrMi){alert("Hoşgeldiniz")}
+    </script>
+</body>
+</html>
